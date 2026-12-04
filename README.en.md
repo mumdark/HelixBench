@@ -8,7 +8,10 @@ Models can use the same data and prompts, making it possible to compare data rep
 
 ## Combined prompt
 
-> For each of the 10 tasks below, use the corresponding dataset and task description to create a separate visualization. Choose layouts, colors, and annotations that suit the data, producing clear and visually appealing figures for scientific presentation.
+```text
+GitHub repository: https://github.com/mumdark/HelixBench
+For each of the 10 tasks below, follow the task description and visualize the corresponding dataset.
+```
 
 ## 1. ComplexHeatmap multi-omics heatmap
 
