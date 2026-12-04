@@ -9,8 +9,8 @@ Models can use the same data and prompts, making it possible to compare data rep
 ## Combined prompt
 
 ```text
+Follow the 10 task prompts in the README of the GitHub repository below. Use the corresponding dataset to create a visualization for each task.
 GitHub repository: https://github.com/mumdark/HelixBench
-For each of the 10 tasks below, follow the task description and visualize the corresponding dataset.
 ```
 
 ## 1. ComplexHeatmap multi-omics heatmap

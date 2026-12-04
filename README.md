@@ -9,8 +9,8 @@
 ## 汇总提示词
 
 ```text
+请按照下方 GitHub 仓库 README 中的 10 个任务提示词，使用各任务对应的数据，逐一完成可视化。
 GitHub 仓库：https://github.com/mumdark/HelixBench
-请根据下方 10 个任务的描述，分别使用每个任务对应的数据进行可视化
 ```
 
 ## 1. ComplexHeatmap 多组学热图
