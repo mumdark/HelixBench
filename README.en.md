@@ -6,6 +6,10 @@ HelixBench is a set of bioinformatics visualization tasks for comparing the plot
 
 Models can use the same data and prompts, making it possible to compare data representation, layout, and visual quality. The datasets are organized in the numbered directories.
 
+## Combined prompt
+
+> For each of the 10 tasks below, use the corresponding dataset and task description to create a separate visualization. Choose layouts, colors, and annotations that suit the data, producing clear and visually appealing figures for scientific presentation.
+
 ## 1. ComplexHeatmap multi-omics heatmap
 
 Using the BRCA multi-omics data in `01_ComplexHeatmap_TCGA/breast.TCGA.rda`, create a clustered heatmap that combines mRNA, miRNA, protein expression, and breast cancer subtypes. Clearly show clustering and expression patterns across subtypes, using a style suitable for a scientific publication.
